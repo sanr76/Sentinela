@@ -11,5 +11,3 @@ App Android que bloqueia chamadas por regras tuas e alerta para SMS e mensagens 
 
 ## Limites
 Não ouve chamadas. Os SMS bloqueados continuam na caixa de entrada.
-
-Nada Sobre Nós, Sem Nós.
